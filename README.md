@@ -1,4 +1,4 @@
-# hey, i'm ali 👋
+# hey, i'm ali 
 
 i'm a student at NUST Business School, and the thing i care about most isn't a subject. it's a question:
 
