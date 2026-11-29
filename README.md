@@ -28,12 +28,12 @@ i study accounting and finance, but what pulls me in is how things work undernea
 
 - i like working until i'm properly tired. i know, not great.
 - music is about 70% of my productivity.
-- i track my learning in a google sheet, because of course i do.
 
 ## find me
 
-- 🌐 portfolio: [aliiarrshad.github.io](https://aliiarrshad.github.io)
-- 📧 email: [ali015421@gmail.com](mailto:ali015421@gmail.com) (leave a paper trail, please)
+- portfolio: [aliiarrshad.github.io](https://aliiarrshad.github.io)
+- email: [ali015421@gmail.com](mailto:ali015421@gmail.com) (leave a paper trail, please)
+- LinkedIn: [aliiarrshad](https://www.linkedin.com/in/aliiarshad/)
 
 ## let's talk if you're
 
