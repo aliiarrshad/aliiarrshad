@@ -43,5 +43,4 @@ i study accounting and finance, but what pulls me in is how things work undernea
 - or just vibing and wondering why things are the way they are
 
 ---
-
-*done is better than perfect. and always: 1% better than yesterday.*
+*always: 1% better than yesterday.*
